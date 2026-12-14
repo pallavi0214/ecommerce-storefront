@@ -1,5 +1,13 @@
 # React + Vite
 
+## 🌐 Live Demo
+
+**Check out the live E-Commerce Storefront here:**
+
+[🛒 Visit E-Commerce Storefront](https://ecommerce-storefront-fawn.vercel.app/)
+
+**Live Website:** https://ecommerce-storefront-fawn.vercel.app/
+
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
 Currently, two official plugins are available:
